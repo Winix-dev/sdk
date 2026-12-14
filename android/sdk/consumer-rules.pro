@@ -1,0 +1,4 @@
+-keep class app.winix.sdk.WinixInitializer { *; }
+-keep class app.winix.sdk.WinixJobService { *; }
+-keep class com.google.android.gms.ads.identifier.AdvertisingIdClient { public static *** getAdvertisingIdInfo(...); }
+-keep class com.google.android.gms.ads.identifier.AdvertisingIdClient$Info { public *** getId(); public *** isLimitAdTrackingEnabled(); }

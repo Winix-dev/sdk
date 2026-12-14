@@ -1,0 +1,14 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <queries>
+        <provider android:authorities="app.winix.attribution;app.winix.demo.attribution" />
+    </queries>
+    <application>
+        <provider android:name=".WinixInitializer" android:authorities="${applicationId}.winix.initializer" android:exported="false" android:initOrder="10" />
+        <service android:name=".WinixJobService" android:permission="android.permission.BIND_JOB_SERVICE" android:exported="true" />
+        <service android:name=".WinixDiscoveryService" android:exported="true" android:permission="android.permission.BIND_JOB_SERVICE">
+            <intent-filter><action android:name="app.winix.sdk.DISCOVER" /></intent-filter>
+        </service>
+    </application>
+</manifest>

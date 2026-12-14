@@ -1,0 +1,11 @@
+.gradle/
+.kotlin/
+**/build/
+.build/
+.swiftpm/
+node_modules/
+local.properties
+react-native/native/
+react-native/LICENSE
+*.tgz
+.DS_Store

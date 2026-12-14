@@ -6,6 +6,16 @@ The SDK displays no UI, requests no runtime permission, and opens no other app. 
 
 Current version: **0.3.0**.
 
+## Repository contents
+
+| Path | Content |
+| --- | --- |
+| `android/sdk/` | Android SDK, Kotlin (`co.winix:winix-sdk`) |
+| `ios/Sources/` and `Package.swift` | iOS SDK, Swift (`WinixSDK`) |
+| `react-native/` | React Native and Expo package (`@winix/sdk`): JavaScript bridge, Expo config plugin, and native modules that call the Android and iOS SDKs |
+
+Install the SDK from the package registries below rather than from these sources. To build from source: `./gradlew :android:sdk:assembleRelease` (JDK 17 and the Android SDK, API 36), `swift build`, and `npm pack ./react-native`, which copies the Android and iOS sources into the package.
+
 ## Requirements
 
 | Platform | Minimum |

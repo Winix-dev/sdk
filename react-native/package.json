@@ -1,0 +1,29 @@
+{
+  "name": "@winix/sdk",
+  "version": "0.3.0",
+  "description": "Winix attribution SDK for React Native and Expo: passive install attribution and durable event delivery",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/winix-dev/winix-sdk.git"
+  },
+  "homepage": "https://github.com/winix-dev/winix-sdk#readme",
+  "bugs": { "url": "https://github.com/winix-dev/winix-sdk/issues" },
+  "keywords": ["winix", "attribution", "android", "ios", "react-native", "expo", "offline"],
+  "engines": { "node": ">=20" },
+  "main": "index.js",
+  "types": "index.d.ts",
+  "react-native": "index.js",
+  "files": ["index.js", "index.d.ts", "bridge.js", "native-intent.js", "native-intent.d.ts", "app.plugin.js", "plugin-helpers.js", "android", "ios", "native", "react-native.config.js", "WinixSDK.podspec"],
+  "scripts": {
+    "build:native": "node scripts/prepare.js",
+    "prepack": "node scripts/prepare.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "peerDependencies": {
+    "react-native": ">=0.76.0",
+    "@expo/config-plugins": ">=9"
+  },
+  "peerDependenciesMeta": {"@expo/config-plugins": {"optional": true}},
+  "license": "SEE LICENSE IN LICENSE",
+  "publishConfig": { "access": "public" }
+}
