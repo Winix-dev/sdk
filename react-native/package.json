@@ -4,10 +4,10 @@
   "description": "Winix attribution SDK for React Native and Expo: passive install attribution and durable event delivery",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/winix-dev/winix-sdk.git"
+    "url": "git+https://github.com/Winix-dev/sdk.git"
   },
-  "homepage": "https://github.com/winix-dev/winix-sdk#readme",
-  "bugs": { "url": "https://github.com/winix-dev/winix-sdk/issues" },
+  "homepage": "https://github.com/Winix-dev/sdk#readme",
+  "bugs": { "url": "https://github.com/Winix-dev/sdk/issues" },
   "keywords": ["winix", "attribution", "android", "ios", "react-native", "expo", "offline"],
   "engines": { "node": ">=20" },
   "main": "index.js",

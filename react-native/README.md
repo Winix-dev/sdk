@@ -45,7 +45,7 @@ export { redirectSystemPath } from '@winix/sdk/native-intent';
 
 If you already have a `+native-intent` file, call `isWinixLink(path)` from the same module and return your home route for Winix links.
 
-The full integration guide for your app, with your app ID and link scheme filled in, is in your Winix Business dashboard. Privacy disclosures for the app stores are listed at https://github.com/winix-dev/winix-sdk#privacy-disclosures.
+The full integration guide for your app, with your app ID and link scheme filled in, is in your Winix Business dashboard. Privacy disclosures for the app stores are listed at https://github.com/Winix-dev/sdk#privacy-disclosures.
 
 ## License
 

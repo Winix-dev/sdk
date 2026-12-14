@@ -29,7 +29,7 @@ You need the public app ID shown in your Winix Business dashboard (`app_` follow
 
 ## Install
 
-**iOS.** In Xcode, choose File > Add Package Dependencies, enter `https://github.com/winix-dev/winix-sdk`, and select version `0.3.0` or later. Add the `WinixSDK` library to your app target.
+**iOS.** In Xcode, choose File > Add Package Dependencies, enter `https://github.com/Winix-dev/sdk`, and select version `0.3.0` or later. Add the `WinixSDK` library to your app target.
 
 **Android.** `implementation("co.winix:winix-sdk:0.3.0")`
 

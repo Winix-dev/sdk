@@ -19,7 +19,7 @@ android {
     }
     kotlinOptions { jvmTarget = "17" }
     testOptions { unitTests.isReturnDefaultValues = true }
-    publishing { singleVariant("release") { withSourcesJar() } }
+    publishing { singleVariant("release") { withSourcesJar(); withJavadocJar() } }
 }
 afterEvaluate {
     publishing {
@@ -30,17 +30,27 @@ afterEvaluate {
                 pom {
                     name.set("Winix SDK")
                     description.set("Winix attribution SDK for Android: passive install attribution and durable event delivery")
-                    url.set("https://github.com/winix-dev/winix-sdk")
+                    url.set("https://github.com/Winix-dev/sdk")
                     licenses {
                         license {
                             name.set("Winix Attribution SDK License")
-                            url.set("https://github.com/winix-dev/winix-sdk/blob/main/LICENSE")
+                            url.set("https://github.com/Winix-dev/sdk/blob/main/LICENSE")
                             distribution.set("manual")
                         }
                     }
+                    developers {
+                        developer {
+                            id.set("winix")
+                            name.set("Winix LLC")
+                            email.set("contact@winix.co")
+                            organization.set("Winix LLC")
+                            organizationUrl.set("https://winix.co")
+                        }
+                    }
                     scm {
-                        url.set("https://github.com/winix-dev/winix-sdk")
-                        connection.set("scm:git:https://github.com/winix-dev/winix-sdk.git")
+                        url.set("https://github.com/Winix-dev/sdk")
+                        connection.set("scm:git:https://github.com/Winix-dev/sdk.git")
+                        developerConnection.set("scm:git:https://github.com/Winix-dev/sdk.git")
                     }
                 }
             }
