@@ -1,0 +1,115 @@
+Winix Attribution SDK License
+
+Copyright (c) 2026 Winix LLC. All rights reserved.
+
+The Winix SDK is an attribution and event measurement library for mobile apps.
+It links installs of, and actions in, a partner's app to the Winix missions
+that led to them, and delivers the partner's events to the Winix Business API.
+This license covers its Android, iOS, React Native, and Expo source code,
+compiled forms, and documentation (the "SDK").
+
+"Winix" means Winix LLC, a Delaware limited liability company. "You" means the
+company or organization that uses the SDK. "Partner Apps" means the mobile
+applications that you own or operate and register in your Winix Business
+account.
+
+1. License grant
+
+Winix grants you a worldwide, non-exclusive, non-transferable,
+non-sublicensable, royalty-free license, for as long as you hold a Winix
+Business account, to:
+
+a) use, copy, and compile the SDK, and integrate it into Partner Apps;
+b) distribute the SDK in compiled form, only as part of Partner Apps, to end
+   users through app stores and your other distribution channels;
+c) modify the SDK only to build, fix, or maintain Partner Apps, without
+   changing the data it collects, how it identifies itself, or how it takes
+   part in attribution.
+
+You may use the SDK only with the Winix services. Your employees and
+contractors may exercise these rights on your behalf, and you are responsible
+for them.
+
+2. Restrictions
+
+You must not:
+
+a) use the SDK, or any part or derivative of it, with a service other than
+   Winix, or to build or improve a competing attribution, measurement, or
+   rewards service;
+b) publish, sell, rent, lend, or sublicense the SDK source code, or distribute
+   the SDK other than as part of Partner Apps;
+c) remove or change copyright or license notices;
+d) change the SDK, its configuration, or its network traffic to fabricate or
+   inflate installs, events, or attributions, or to get around fraud controls;
+e) place a Winix secret key in a Partner App or in any client configuration.
+
+3. Privacy and app store rules
+
+a) You must describe in your privacy policy, and in the privacy disclosures of
+   each app store, such as the Data safety section of Google Play and the App
+   Privacy details of the App Store, the data the SDK collects and its
+   purposes, as set out in the Winix integration guide.
+b) You must obtain every consent that the law or an app store requires before
+   collection starts. The SDK can start with collection off and be turned on
+   after consent. On iOS, you show the App Tracking Transparency prompt
+   yourself; the SDK uses the advertising identifier only after the user
+   allows tracking.
+c) You must not use the SDK in apps, or parts of apps, primarily directed at
+   children, or use it to knowingly collect data from children under 13, or
+   under a higher age set by local law.
+d) You must not send through the SDK data that directly identifies a person,
+   such as a name, email address, phone number, or government identifier, or
+   sensitive data, such as payment card, health, or precise location data.
+e) You must comply with the laws and app store policies that apply to Partner
+   Apps.
+
+4. Other agreements
+
+Your use of the Winix services is governed by the Winix Business Terms of
+Service and any other agreement between you and Winix. If such an agreement
+conflicts with this license, the agreement prevails.
+
+5. Ownership
+
+The SDK is licensed, not sold. Winix and its licensors keep all rights, title,
+and interest in the SDK. All rights not expressly granted are reserved. Winix
+may use any feedback you give about the SDK without obligation to you.
+
+6. Third-party components
+
+Third-party components used with the SDK remain subject to their own
+licenses. This license does not restrict them.
+
+7. Termination
+
+This license ends automatically when your Winix Business account is closed or
+terminated. It also ends if you breach it and do not cure the breach within 30
+days after notice from Winix, or immediately for a breach of section 2(d) or
+3. You must then stop including the SDK in new builds and remove it from
+Partner Apps in their next release, and no later than 90 days after the
+license ends. Copies of Partner Apps already installed by end users may remain
+on their devices. Sections 2, 5, 8, 9, and 10 survive termination.
+
+8. No warranty
+
+TO THE EXTENT PERMITTED BY LAW, THE SDK IS PROVIDED "AS IS" AND "AS AVAILABLE",
+WITHOUT WARRANTY OF ANY KIND, INCLUDING ANY IMPLIED WARRANTY OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT. WINIX
+DOES NOT WARRANT THAT THE SDK WILL ATTRIBUTE EVERY INSTALL OR EVENT.
+
+9. Limitation of liability
+
+TO THE EXTENT PERMITTED BY LAW, WINIX IS NOT LIABLE UNDER THIS LICENSE FOR ANY
+INDIRECT, INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES, OR FOR ANY LOSS OF
+PROFITS, REVENUE, OR DATA, AND ITS TOTAL LIABILITY UNDER THIS LICENSE IS
+LIMITED TO ONE HUNDRED US DOLLARS (USD 100). THE LIABILITY PROVISIONS OF ANY
+AGREEMENT MENTIONED IN SECTION 4 GOVERN CLAIMS ABOUT THE WINIX SERVICES.
+
+10. Governing law
+
+This license is governed by the laws of the State of Delaware, USA, without
+regard to its conflict of laws rules. The state and federal courts located in
+Delaware have exclusive jurisdiction over any dispute about it, except that
+Winix may seek injunctive relief in any competent court. If an agreement
+mentioned in section 4 chooses another law or forum, that choice applies.
